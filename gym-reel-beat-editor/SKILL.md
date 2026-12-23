@@ -1,0 +1,73 @@
+---
+name: gym-reel-beat-editor
+description: Plan, structure, and prompt beat-synced gym videos for Instagram Reels, TikTok, and YouTube Shorts using an AI video editor. Use when the user asks to edit gym footage, create a motivational, thought-provoking, or hybrid workout reel, sync cuts to a new song's beats, or generate an AI video editor prompt or shot-by-shot cut plan.
+---
+
+# Gym Reel Beat Editor
+
+Direct and structure beat-synced vertical gym edits (Instagram Reels, TikTok, YouTube Shorts) for AI video editors. Because the music changes on every run, treat the provided song as the dynamic pacing driver and map gym footage onto its energy curve.
+
+## When to Use
+
+- The user wants to edit gym footage into a short-form vertical reel (9:16).
+- The user provides a new song, audio file, BPM, or drop timestamp and wants cuts synced to the beat.
+- The user asks for a motivational/high-energy, thought-provoking/cinematic, or hybrid (reflective intro to high-energy drop) gym edit.
+- The user wants a structured edit plan, beat-sheet, or copy-paste prompt for an AI video editor.
+
+## Steps
+
+### 1. Gather Dynamic Inputs
+Identify what the user provided for this run. If the music or vibe mode is missing, ask briefly before generating the full plan:
+
+- **Audio Driver:** Song title, audio file, BPM, or key timestamps (intro, build-up, main drop, outro).
+- **Vibe Mode:** Select one mode based on user intent:
+  - **Motivational (High-Energy):** Fast cuts, heavy beat-drops, speed ramps on concentric lifts, high contrast.
+  - **Thought-Provoking (Cinematic):** Longer holds, vocal/phrase-synced cuts, reflective pacing, minimal text, room for ambient gym audio.
+  - **Hybrid (Reflective Intro to High-Energy Drop):** Opens with 5-8 seconds of quiet, introspective pacing (breath, chalk, stillness, hook text) before snapping into fast, beat-locked heavy lifting cuts on the drop.
+- **Footage Pool:** Available gym clips (or clip categories: setup/chalking, heavy lifts/PRs, rest/fatigue, walking in/out).
+- **Target Length & Platform:** Default to 20-35 seconds at 9:16 (1080x1920), 30fps (or 60fps for heavy slow-mo).
+
+### 2. Map the Music Arc
+Divide the selected section of the track into four narrative phases before assigning any video clips:
+
+1. **Hook (0s - 2s):** Must open mid-action or on a striking visual/audio moment. Never fade in from black.
+2. **Build-Up (2s to Drop):** Tension-building section matching prep footage (wrapping wrists, stepping up to the bar, chalking hands, locking eyes).
+3. **Drop / Climax (Peak Energy):** Highest intensity lift footage synced directly to downbeats, snares, or bass hits.
+4. **Resolution / Outro (Last 3s - 5s):** Decompression clip (racking the bar, exhaling, walking out) engineered to loop back cleanly into frame 1.
+
+### 3. Apply Mode-Specific Pacing, Color, and Audio Rules
+
+- **Motivational Mode:**
+  - **Pacing:** Cut every 1-2 beats during the drop; use rapid 0.5-beat flashes during the final 2 seconds of the build-up. Trigger speed ramps (e.g., 100% to 50% slow-mo to 120% snap) right at the sticking point or lockout of a heavy lift.
+  - **Color Grading:** High contrast, slightly crushed shadows, desaturated backgrounds so skin tones and physique definition pop. Neutralize harsh fluorescent green/yellow tints.
+  - **SFX & Audio Layering:** Add subtle risers/whooshes leading into the drop, low-end bass hits on PR lockouts, and crisp natural sound (barbell clang, chalk clap, zipper) layered under the music so the edit feels physical.
+
+- **Thought-Provoking Mode:**
+  - **Pacing:** Hold shots longer (4-8 beats or cutting on vocal phrases instead of every drum hit). Keep camera movement smooth or slightly slowed (75%-80% speed) for reflective moments (sitting on the bench, looking down, catching breath).
+  - **Color Grading:** Cooler or muted tones, subtle film grain, and softer highlights to create a moody, introspective atmosphere.
+  - **SFX & Audio Layering:** Duck the music slightly during 1-2 key moments so raw gym audio (heavy breath, barbell clang, quiet footsteps) carries emotional weight.
+
+- **Hybrid Mode (Reflective Intro to High-Energy Drop):**
+  - **Pacing:** Use Thought-Provoking pacing for the first 5-8 seconds (intro/hook), then snap into Motivational pacing (1-2 beat cuts and speed ramps) on the exact beat drop.
+  - **Color Grading:** Shift from muted, softer tones in the reflective intro to punchier high-contrast grading right as the drop hits.
+  - **SFX & Audio Layering:** Duck the music in the intro to highlight raw breath/chalk audio, insert a short riser or silence-cut (0.2s-0.5s beat stop) immediately before the drop, then layer in bass impact and crisp lift SFX on the drop.
+
+### 4. Hook Captions & Loop Engineering
+- **On-Screen Hook (0s - 2s):** Always provide a 1-line hook caption designed to stop scrolling on mute:
+  - *Motivational:* Short, punchy command or statement (1-4 words centered inside safe zones).
+  - *Thought-Provoking / Hybrid:* Reflective, relatable line (5-9 words in clean, minimalist typography in the lower-middle safe zone).
+- **Loop Engineering:** Match the motion direction, lighting, or audio tail of the final 0.5s directly into the opening frame (e.g., walking out of frame into walking into frame, or ending on a breath/barbell clang that bleeds into frame 1) so viewers replay seamlessly.
+
+### 5. Generate the Output Deliverables
+Always provide three concise, actionable blocks:
+
+1. **Beat-Synced Timeline Table:** Columns for `Timestamp / Beat`, `Phase`, `Recommended Clip`, `Pacing / Transition`, and `Text / Audio / SFX Cue`.
+2. **AI Video Editor Prompt:** A single, copy-paste plain-English prompt the user can feed directly into their AI video editor specifying aspect ratio (9:16), beat-sync rules, speed ramps, mode-specific color grading, SFX/audio ducking, loop transition, and safe-zone caption styling.
+3. **Quick Polish Check:** 2-3 fast adjustments to verify before exporting (first-frame hook strength, UI safe-zone clearance, seamless audio/visual loop).
+
+## Gotchas
+
+- Never hardcode a specific song, artist, or fixed BPM across runs; always recalibrate timestamps to the track provided in the current prompt.
+- Avoid cutting *after* the beat; align visual impact frames (bar leaving the floor, lockout, chalk clap) 1-2 frames *before* or directly *on* the beat transient for maximum punch.
+- Keep all text overlays inside the central 9:16 safe zone (avoid the bottom ~20% caption area and right-side engagement buttons on Instagram Reels, TikTok, and YouTube Shorts).
+- Always neutralize mismatched phone camera lighting and overhead fluorescent green tints before applying mode-specific grading.
