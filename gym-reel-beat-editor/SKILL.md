@@ -52,22 +52,39 @@ Divide the selected section of the track into four narrative phases before assig
   - **Color Grading:** Shift from muted, softer tones in the reflective intro to punchier high-contrast grading right as the drop hits.
   - **SFX & Audio Layering:** Duck the music in the intro to highlight raw breath/chalk audio, insert a short riser or silence-cut (0.2s-0.5s beat stop) immediately before the drop, then layer in bass impact and crisp lift SFX on the drop.
 
-### 4. Hook Captions & Loop Engineering
+### 4. Select from the Reusable Transitions Toolkit
+Pick **1-2 transitions per reel** matched to the song's energy so the edit stays clean and intentional rather than over-processed:
+
+- **Smooth Reverse Zoom + Halftone Overlay (Peak Drop / PR Lockout):**
+  - Lead-in clip zooms from `100%` to `135%` scale and rotates `0°` to `5°` clockwise using `cubic-in`.
+  - Immediately follow with the same clip duplicated and reversed, zooming back from `135%` to `100%` and `5°` to `0°` using `cubic-out`.
+  - Layer a full-frame black-and-white halftone dot texture above the cut point set to `Overlay` blend mode with a `0.5s` fade-out animation.
+- **Camera Wipe (Motivational / Hybrid, set-to-set movement):**
+  - Apply a fast `0.2s` directional whip-pan/slide transition matching the movement direction of the outgoing clip (e.g., passing behind a weight stack or pillar), with heavy directional motion blur peaking at the cut frame.
+- **Luma Fade (Thought-Provoking / Hybrid, intros & mood shifts):**
+  - Use a `0.35s` luminance-based fade (`luma fade`) so overhead gym lights and highlights bleed briefly into the next shot before the midtones resolve.
+- **Flicker Mask (Motivational / Hybrid, build-up right before the drop):**
+  - Insert a `0.2s-0.3s` strobe/flicker pulse (2-3 quick exposure drops or masked flashes alternating on the beat transient) right before settling into the incoming lift clip.
+- **Film Burn (All Modes, between sets or leading into the outro):**
+  - Layer a brief `0.3s` warm orange-white film burn / light-leak overlay (`Screen` or `Add` blend mode) peaking at `100%` opacity on the exact cut frame, then fading out cleanly.
+
+### 5. Hook Captions & Loop Engineering
 - **On-Screen Hook (0s - 2s):** Always provide a 1-line hook caption designed to stop scrolling on mute:
   - *Motivational:* Short, punchy command or statement (1-4 words centered inside safe zones).
   - *Thought-Provoking / Hybrid:* Reflective, relatable line (5-9 words in clean, minimalist typography in the lower-middle safe zone).
 - **Loop Engineering:** Match the motion direction, lighting, or audio tail of the final 0.5s directly into the opening frame (e.g., walking out of frame into walking into frame, or ending on a breath/barbell clang that bleeds into frame 1) so viewers replay seamlessly.
 
-### 5. Generate the Output Deliverables
+### 6. Generate the Output Deliverables
 Always provide three concise, actionable blocks:
 
 1. **Beat-Synced Timeline Table:** Columns for `Timestamp / Beat`, `Phase`, `Recommended Clip`, `Pacing / Transition`, and `Text / Audio / SFX Cue`.
-2. **AI Video Editor Prompt:** A single, copy-paste plain-English prompt the user can feed directly into their AI video editor specifying aspect ratio (9:16), beat-sync rules, speed ramps, mode-specific color grading, SFX/audio ducking, loop transition, and safe-zone caption styling.
+2. **AI Video Editor Prompt:** A single, copy-paste plain-English prompt the user can feed directly into their AI video editor specifying aspect ratio (9:16), beat-sync rules, speed ramps, mode-specific color grading, SFX/audio ducking, selected transitions from the toolkit (with exact durations, curves, and blend modes), loop transition, and safe-zone caption styling.
 3. **Quick Polish Check:** 2-3 fast adjustments to verify before exporting (first-frame hook strength, UI safe-zone clearance, seamless audio/visual loop).
 
 ## Gotchas
 
 - Never hardcode a specific song, artist, or fixed BPM across runs; always recalibrate timestamps to the track provided in the current prompt.
 - Avoid cutting *after* the beat; align visual impact frames (bar leaving the floor, lockout, chalk clap) 1-2 frames *before* or directly *on* the beat transient for maximum punch.
+- Limit transitions from the Reusable Transitions Toolkit to 1-2 peak moments per reel so the edit hits hard without feeling repetitive or noisy.
 - Keep all text overlays inside the central 9:16 safe zone (avoid the bottom ~20% caption area and right-side engagement buttons on Instagram Reels, TikTok, and YouTube Shorts).
 - Always neutralize mismatched phone camera lighting and overhead fluorescent green tints before applying mode-specific grading.
