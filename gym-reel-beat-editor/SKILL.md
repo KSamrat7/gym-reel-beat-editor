@@ -52,8 +52,17 @@ Divide the selected section of the track into four narrative phases before assig
   - **Color Grading:** Shift from muted, softer tones in the reflective intro to punchier high-contrast grading right as the drop hits.
   - **SFX & Audio Layering:** Duck the music in the intro to highlight raw breath/chalk audio, insert a short riser or silence-cut (0.2s-0.5s beat stop) immediately before the drop, then layer in bass impact and crisp lift SFX on the drop.
 
-### 4. Select from the Reusable Transitions Toolkit
-Pick **1-2 transitions per reel** matched to the song's energy so the edit stays clean and intentional rather than over-processed:
+#### Cinematic Fluorescent-Fix Color Grading Preset (Copy-Paste Ready)
+Include this base preset (plus the matching mode tweak) inside the AI Video Editor Prompt whenever harsh overhead gym lighting needs cleanup:
+
+- **Base Preset:** "Color grade this gym footage to remove harsh overhead fluorescent lighting and create a clean, cinematic look. First, neutralize green and yellow color casts by shifting tint slightly toward magenta (+8 to +12) and cooling white balance slightly (-5 to -10). Lower highlights (-15 to -25) so overhead lights do not blow out, drop shadows (-15 to -20) for depth, and add a gentle S-curve for punchy contrast. Desaturate overall background colors (-15 to -20) so bright gym plates and walls recede while keeping skin tones natural and balanced. Increase clarity/texture slightly (+10) for muscle definition, add a subtle vignette (12%), and apply light 35mm film grain (8%) to unify clips shot under mismatched lighting."
+- **Motivational Tweak:** "Push contrast slightly higher (+10), deepen the black point so shadows look rich and crushed, and lift warm skin midtones slightly so physique definition pops against a cool, desaturated background."
+- **Thought-Provoking Tweak:** "Keep contrast softer and more matte by raising the black point slightly (+5), cool the shadows further into a muted slate-blue tone, and keep saturation low (-25) for a quiet, reflective atmosphere."
+- **Hybrid Tweak:** "Apply the muted, cooler matte grade to the opening reflective intro, then snap directly into the high-contrast, deeper-shadow motivational grade on the exact frame of the beat drop."
+- **Multi-Gym Color Matching:** When cutting between clips from different gyms or lighting setups (e.g., moody dark lighting vs. bright warm commercial lighting), match exposure and white balance across both environments before applying the final grade so alternating cuts feel cohesive instead of jarring.
+
+### 4. Select from the Reusable Transitions Toolkit (80/20 Rule)
+Keep **~80% of cuts as clean hard cuts** matched to motion and beat transients. Pick **1-2 transitions per reel** from this toolkit matched to the song's energy so the edit stays clean and intentional rather than over-processed:
 
 - **Smooth Reverse Zoom + Halftone Overlay (Peak Drop / PR Lockout):**
   - Lead-in clip zooms from `100%` to `135%` scale and rotates `0°` to `5°` clockwise using `cubic-in`.
@@ -68,23 +77,29 @@ Pick **1-2 transitions per reel** matched to the song's energy so the edit stays
 - **Film Burn (All Modes, between sets or leading into the outro):**
   - Layer a brief `0.3s` warm orange-white film burn / light-leak overlay (`Screen` or `Add` blend mode) peaking at `100%` opacity on the exact cut frame, then fading out cleanly.
 
-### 5. Hook Captions & Loop Engineering
-- **On-Screen Hook (0s - 2s):** Always provide a 1-line hook caption designed to stop scrolling on mute:
-  - *Motivational:* Short, punchy command or statement (1-4 words centered inside safe zones).
-  - *Thought-Provoking / Hybrid:* Reflective, relatable line (5-9 words in clean, minimalist typography in the lower-middle safe zone).
+### 5. Mode-Specific Captions, Hook & Loop Engineering
+Never use default AI subtitle templates or clunky black background boxes. Style captions explicitly by mode and keep them inside the **central 9:16 safe zone**:
+
+- **Motivational Captions:** Bold, condensed all-caps sans-serif (e.g., Anton, Bebas Neue, Oswald Bold) in white with a subtle dark drop shadow or soft glow; optionally highlight 1 power word per line in a crisp accent color. Animate with a hard `115% -> 100%` scale pop (`0.1s`) or word-by-word slam synced directly to kick/snare beats. Clear text before cutting to a new scene when appropriate.
+- **Thought-Provoking Captions:** Clean, wide-tracked lowercase or sentence case (e.g., Inter, Helvetica Neue, minimal serif), thin-to-medium weight at `75%-85%` opacity, centered in the lower-middle safe zone. Animate with a slow `0.4s` fade-in or gentle upward drift (`+8px`) synced to vocal phrases or breaths.
+- **Hybrid Captions:** Open with the minimal, low-opacity Thought-Provoking hook, clear to blank for `0.2s-0.5s` right before the drop, then slam the bold Motivational line/words onto the exact drop frame.
+- **On-Screen Hook (0s - 2s):** Always provide a 1-line hook caption designed to stop scrolling on mute (1-4 punchy words for Motivational; 5-9 reflective words for Thought-Provoking/Hybrid).
 - **Loop Engineering:** Match the motion direction, lighting, or audio tail of the final 0.5s directly into the opening frame (e.g., walking out of frame into walking into frame, or ending on a breath/barbell clang that bleeds into frame 1) so viewers replay seamlessly.
 
 ### 6. Generate the Output Deliverables
 Always provide three concise, actionable blocks:
 
 1. **Beat-Synced Timeline Table:** Columns for `Timestamp / Beat`, `Phase`, `Recommended Clip`, `Pacing / Transition`, and `Text / Audio / SFX Cue`.
-2. **AI Video Editor Prompt:** A single, copy-paste plain-English prompt the user can feed directly into their AI video editor specifying aspect ratio (9:16), beat-sync rules, speed ramps, mode-specific color grading, SFX/audio ducking, selected transitions from the toolkit (with exact durations, curves, and blend modes), loop transition, and safe-zone caption styling.
-3. **Quick Polish Check:** 2-3 fast adjustments to verify before exporting (first-frame hook strength, UI safe-zone clearance, seamless audio/visual loop).
+2. **AI Video Editor Prompt:** A single, copy-paste plain-English prompt the user can feed directly into their AI video editor specifying aspect ratio (9:16), beat-sync rules, 80/20 hard-cut rule, dead-air trimming, speed ramps, the Cinematic Fluorescent-Fix Color Grading Preset (with mode tweak and multi-gym matching), SFX/audio ducking, selected transitions from the toolkit (with exact durations, curves, and blend modes), mode-specific caption typography/motion/safe-zone rules, and loop transition.
+3. **Quick Polish Check:** 2-3 fast adjustments to verify before exporting (first-frame hook strength, no blank/error frames or dead-air walk-offs during the drop, UI safe-zone clearance, seamless audio/visual loop).
 
 ## Gotchas
 
 - Never hardcode a specific song, artist, or fixed BPM across runs; always recalibrate timestamps to the track provided in the current prompt.
 - Avoid cutting *after* the beat; align visual impact frames (bar leaving the floor, lockout, chalk clap) 1-2 frames *before* or directly *on* the beat transient for maximum punch.
+- Trim `0.2s-0.4s` of dead air from the start/end of raw clips and never leave walk-away/cooldown frames inside the peak beat drop.
+- Inspect for and remove any blank, dark, or broken AI-generated transition/error frames before finalizing.
+- Never cut back-to-back between two nearly identical framing angles of the same exercise; respect motion continuity across cuts.
 - Limit transitions from the Reusable Transitions Toolkit to 1-2 peak moments per reel so the edit hits hard without feeling repetitive or noisy.
-- Keep all text overlays inside the central 9:16 safe zone (avoid the bottom ~20% caption area and right-side engagement buttons on Instagram Reels, TikTok, and YouTube Shorts).
-- Always neutralize mismatched phone camera lighting and overhead fluorescent green tints before applying mode-specific grading.
+- Keep all text overlays inside the central 9:16 safe zone (avoid the bottom ~20% caption area, top edge, and right-side engagement buttons on Instagram Reels, TikTok, and YouTube Shorts).
+- Always neutralize mismatched phone camera lighting, overhead fluorescent green tints, and color temperature shifts between different gyms before applying mode-specific grading.
